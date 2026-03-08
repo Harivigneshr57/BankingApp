@@ -1,0 +1,345 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+.flex{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+}
+h1{
+    color: #194B87;
+}
+h6{
+    color: black;
+    font-size: 1.25rem;
+}
+p{
+    color: black;
+    font-size: 1rem;
+    font-weight: 900;
+}
+#logins{
+    width: 100%;
+    display: block;
+    height: 100%;
+    background: linear-gradient(to bottom right,#194B87,#0E2F59);
+}
+.login{
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+}
+.loginform{
+    width: 25%;
+    background-color: white;
+    border-radius: 1rem;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.signinform{
+    display: none;
+    width: 25%;
+    background-color: white;
+    border-radius: 1rem;
+    padding: 2rem;
+    flex-direction: column;
+    gap: 2rem;
+}
+.loginhead{
+    flex-direction: column;
+    gap: 2rem;
+}
+.divs > div{
+    width: 2rem;
+    height: 2rem;
+    border: 1px solid #ddd;
+}
+.divs{
+    gap: .2rem;
+}
+.loginbody,form{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+input{
+    padding: 1rem;
+    border: 2px solid #ddd;
+    border-radius: .5rem;
+    font-size: 1rem;
+}
+#signin,#signup,#transfer{
+    background-color:#194B87;
+    border: none;
+    padding: 1rem;
+    color: white;
+    font-size: 1rem;
+    font-weight: 900;
+    border-radius: .5rem;
+}
+.loginfooter{
+    gap: .5rem;
+    flex-direction: column;
+}
+.loginfooter > p{
+    color:#194B87;
+    transition: .5s all ease-in-out;
+}
+button{
+    transition: .5s all ease-in-out;
+}
+button:hover{
+    transform: translateY(-5px);
+    cursor: pointer;
+    transition: .5s all ease-in-out;
+}
+.loginfooter > p:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+header{
+    padding: 1.5rem;
+}
+#body{
+    display: none;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1A4E8C;
+    color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.names > i{
+    font-size: 2rem;
+}
+.names{
+    gap: 1rem;
+}
+.welcome{
+    gap: 1rem;
+}
+.firstletter{
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    background-color: white;
+    color: #0E2F59;
+    font-weight: 900;
+    font-size: 1.25rem;
+}
+main{
+    padding: 8rem;
+    gap: 3rem;
+    display: flex;
+    justify-content: center;
+}
+.accountdetails{
+    background: linear-gradient(to right bottom,#2D5485,#0E2F59);
+    padding: 2rem;
+    border-radius: 1rem;
+    transition: .5s all ease-in-out;  
+}
+.accountdatahead{
+    padding: 1rem;
+    border-bottom: 1px solid white;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10rem;
+}
+.accountdatahead > p{
+    color: greenyellow  ;
+}
+.action{
+    flex-direction: column;
+    gap: 3rem;
+}
+.actions{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 2rem;
+}
+.actiondivs{
+    padding: 2rem 5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    flex-direction: column;
+    gap: 1rem;
+    border-radius: 1rem;
+    transition: .5s all ease-in-out;  
+}
+.actiondivs > i{
+    font-size: 1rem;
+}
+
+.actiondivs > h2{
+    font-size: 1rem;
+}
+.historyhead{
+    color: #0E2F59;
+    font-size: 1.5rem;
+    border-bottom: 1px solid #eee;
+    padding: 1rem;
+}
+.history{
+    width: 100%;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    height: 35rem;
+    overflow-y: scroll;
+}
+.accountdatabody{
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    color: white;
+}
+.accountdata{
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+.accountdatabody > h1,.accountdatabody > p{
+    color: white;
+}
+.accountdatabody > h2,.accountdatabody > h3{
+    color: #F5C542;
+}
+.historybody{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.transactions{
+    display: flex;
+    /* display: none; */
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+}
+.actionicon{
+    padding: 1rem;
+    gap: 1rem;
+}
+.whichaction{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.time > h2{
+    color: black;
+    font-size: 1rem;
+}
+.time > p{
+    color: #6c757d;
+}
+#actionamounts > h5{
+    font-size: 1.5rem;
+    color: #AE1C28;
+}
+
+#actionamount > h5{
+    font-size: 1.5rem;
+    color: #1A4E8C;
+}
+
+.actionarrow{
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    background-color: #AE1C28;
+    color: white;
+}
+.actionarrows{
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    background-color: #1A4E8C;
+    color: white;
+}
+.time{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.historyhead > h3{
+    font-size: 1.5rem;
+}
+.actiondivs:hover,.accountdetails:hover,#transfer{
+    transform: translateY(-5px);
+    transition: .5s all ease-in-out; 
+    background-color: #194B87;
+    color: white; 
+}
+#empty{
+    width: 100%;
+    height:90%;
+}
+#error{
+    color: red;
+    font-size: 1rem;
+    font-weight: 900;
+}
+.amountactions{
+    display: none;
+    position: absolute;
+    top: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(1rem);
+    box-shadow: rgba(255, 255, 255, 0.2);
+}
+.money{
+    padding: 2rem;
+    background-color: white;
+    border-radius: 1rem;
+    width: 25%;
+}
+.moneyheader{
+    padding: 1rem;
+    border-bottom: 1px solid #eee;
+    justify-content: space-between;
+}
+.moneybody{
+    padding: 1rem;
+    width: 100%;
+}
+#whatmoney{
+    color: #194B87;
+}
+#close{
+    background-color: white;
+    font-size: 2rem;
+    color: black;
+    border: none;
+}
+#error1,#error2{
+    color: #AE1C28;
+}
+#logout{
+    padding: .75rem;
+    background-color: white;
+    border: none;
+    color: #194B87;
+    border-radius: 1rem;
+    font-size: 1rem;
+    font-weight: 900;
+}

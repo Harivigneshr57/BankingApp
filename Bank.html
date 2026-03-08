@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Bank.css">
+    <script src="Bank.js" defer></script>
+    <script src="https://kit.fontawesome.com/98e2b2ba81.js" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="logins">
+        <div class="login flex">
+            <div class="loginform">
+                <div class="loginhead flex">
+                    <div class="divs flex">
+                        <div class="red" style="background-color: #AE1C28;"></div>
+                        <div class="white" style="background-color: #FFFFFF;"></div>
+                        <div class="blue" style="background-color: #1A4E8C;"></div>
+                    </div>
+                    <h1>MINI BANKING</h1>
+                    <h6>Secure Bank Account Simulation</h6>
+                </div>
+                <div class="loginbody">
+                    <form>
+                        <p>ACCOUNT NUMBER</p>
+                        <input id="laccountno" type="number" placeholder="Enter Your Account Number" required>
+                        <p>PIN</p>
+                        <input id="lpin" type="password" placeholder="Enter Your PIN">
+                        <button id="signin">SIGN IN</button>
+                    </form>
+                </div>
+                <div class="loginfooter flex">
+                    <p id = "error1"></p>
+                    <h6>Don't have an account?</h6>
+                    <p id="create">Create one</p>
+                </div>
+            </div>
+            <div class="signinform">
+                <div class="loginhead flex">
+                    <div class="divs flex">
+                        <div class="red" style="background-color: #AE1C28;"></div>
+                        <div class="white" style="background-color: #FFFFFF;"></div>
+                        <div class="blue" style="background-color: #1A4E8C;"></div>
+                    </div>
+                    <h1>MINI BANKING</h1>
+                </div>
+                <div class="loginbody">
+                    <form>
+                        <p>Name</p>
+                        <input id="name" type="text" placeholder="Enter Name" required>
+                        <p>PIN</p>
+                        <input id="spin" type="password" placeholder="Enter PIN" required>
+                        <button id="signup" type="submit">SIGN UP</button>
+                    </form>
+                </div>
+                <div class="loginfooter flex">
+                    <p id="error"></p>
+                    <p id="sign">SIGN IN</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="body">
+        <header>
+            <div class="names flex">
+                <i class="fas fa-university"></i>
+                <h2>MINI BANKING</h2>
+            </div>
+            <div class="welcome flex">
+                <div class="firstletter flex">
+
+                </div>
+                <h2 id="welcome"></h2>
+                <button id="logout">Logout</button>
+            </div>
+        </header>
+        <main>
+            <div class="accountdetails">
+                <div class="accountdata">
+                    <div class="accountdatahead">
+                        <h3>SAVINGS ACCOUNT</h3>
+                        <p>Active</p>
+                    </div>
+                    <div class="accountdatabody">
+                        <h2 id="accountnumber"></h2>
+                        <h1 id="total"></h1>
+                        <h3>Account Holder : </h3>
+                        <h1 id="holdername"></h1>
+                    </div>
+                </div>
+            </div>
+            <div class="action flex">
+                <div class="actions">
+                    <div class="actiondivs flex" id="depo">
+                        <i class="fas fa-arrow-down"></i>
+                        <h2>DEPOSIT</h2>
+                    </div>
+                    <div class="actiondivs flex" id="with">
+                        <i class="fas fa-arrow-up"></i>
+                        <h2>WITHDRAW</h2>
+                    </div>
+                </div>
+                <div class="history">
+                    <div class="historyhead">
+                        <h3>RECENT TRANSACTIONS</h3>
+                    </div>
+                    <div class="historybody">
+                        
+                    </div>
+                    <div id="empty" class="flex">
+                        <h2>NO RECENT TRANSACTIONS!</h2>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <div class="amountactions flex">
+        <div class="money">
+            <div class="moneyheader flex">
+                <h2 id="whatmoney"></h2>
+                <button id="close">×</button>
+            </div>
+            <div class="moneybody">
+                <form>
+                    <p>AMOUNT ($) (Max:1,00,000)</p>
+                    <input type="number" min="0" max="1000000" id="transferamount" placeholder="Enter Amount" required>
+                    <p>DESCRIPTION (optional)</p>
+                    <input type="text" maxlength="25" id="desc" placeholder="Enter Description" >
+                    <button id="transfer" type="submit"></button>
+                    <p id="error2"></p>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
